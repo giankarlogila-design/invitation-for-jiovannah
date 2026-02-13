@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Special Valentine Invitation</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', cursive;
+    background: linear-gradient(to bottom right, #ffc0cb, #ffe6f0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    max-width: 400px;
+}
+
+h1 {
+    color: #ff4d88;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.yes {
+    background-color: #ff66a3;
+    color: white;
+}
+
+.no {
+    background-color: #ffb3cc;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+.hidden {
+    display: none;
+}
+
+.letter {
+    margin-top: 20px;
+    color: #444;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>💖 A Special Valentine’s Invitation 💖</h1>
+    <p>For My Dearest Jiovannah</p>
+    <p>Someone has something special to ask you...</p>
+
+    <div id="buttons">
+        <button class="yes" onclick="showLetter()">YES 💕</button>
+        <button class="no" onclick="moveButton()">NO 🙈</button>
+    </div>
+
+    <div id="letter" class="hidden letter">
+        <p><strong>My Dearest Jiovannah,</strong></p>
+        <p>
+        You are the soft pink in my world and the sweetest part of my days.
+        Being with you feels like peace, laughter, and home.
+        </p>
+        <p>
+        This Valentine’s Day, I don’t need grand gestures —
+        I just need you.
+        </p>
+        <h2>Will you be my Valentine? 💖</h2>
+        <p>With all my heart, yours always.</p>
+    </div>
+</div>
+
+<script>
+function showLetter() {
+    document.getElementById("letter").classList.remove("hidden");
+    document.getElementById("buttons").classList.add("hidden");
+}
+
+function moveButton() {
+    alert("Are you sure? My heart only prepared one answer for you 💕 Try again!");
+}
+</script>
+
+</body>
+</html>
